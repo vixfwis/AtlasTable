@@ -1,0 +1,5 @@
+displayName = Atlas Table
+author = vixfwis
+version = 1.0.0
+side = Both
+buildIgnore = tests\*, *.md, *.sln, LICENSE*

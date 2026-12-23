@@ -1,0 +1,13 @@
+# Store and check out all text files with LF line endings, on every platform.
+* text=auto eol=lf
+
+# Binary files: never touch line endings or diff them as text
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.tmod binary
+*.xnb binary
+*.dll binary
+*.exe binary
+*.atlas binary

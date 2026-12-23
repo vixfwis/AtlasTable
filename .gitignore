@@ -1,0 +1,11 @@
+# build output
+bin/
+obj/
+*.user
+.vs/
+
+# IDE files (JetBrains Rider, any folder depth)
+.idea/
+*.sln.iml
+*.DotSettings.user
+_ReSharper*/

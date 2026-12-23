@@ -1,0 +1,6 @@
+Atlas Table lets players in multiplayer pool their map discoveries at a table.
+
+Right-click an Atlas Table to record what you've explored since your last visit and learn what everyone else has recorded.
+The server keeps the shared atlas, so players who join later still get it.
+
+Crafted at a Sawmill: 10 Wood, 2 Silk, 1 Lens, 2 Iron or Lead Bars.

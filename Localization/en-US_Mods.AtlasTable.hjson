@@ -1,0 +1,48 @@
+Items: {
+	AtlasTableItem: {
+		DisplayName: Atlas Table
+		Tooltip:
+			'''
+			Right-click to record your map discoveries
+			and learn what other players have recorded
+			'''
+	}
+}
+
+Tiles.AtlasTableTile.MapEntry: Atlas Table
+
+Messages: {
+	Started: Consulting the atlas...
+	Done: Atlas updated: recorded {0} regions, learned {1} regions from other players.
+	DoneRecorded: Atlas updated: recorded {0} regions. Nothing new from other players.
+	DoneLearned: Atlas updated: learned {0} regions from other players.
+	NothingNew: The atlas has nothing new for you, and you have nothing new for it.
+	Busy: Already consulting the atlas, please wait.
+	Preparing: The atlas is still getting ready, try again in a moment.
+	MultiplayerOnly: The Atlas Table only works in multiplayer.
+	TimedOut: The atlas sync timed out.
+	RejectTooFar: You are too far from the Atlas Table.
+	RejectNoTable: There is no Atlas Table there.
+	RejectNoAtlas: The server has no atlas for this world.
+	RejectError: The atlas sync failed. Check the logs for details.
+}
+
+Configs: {
+	AtlasServerConfig: {
+		DisplayName: Atlas Table (server)
+
+		SharedBrightnessPercent: {
+			Label: Shared map brightness (%)
+			Tooltip: Map tiles learned from the atlas are shown at this percent of their brightness in the atlas.
+		}
+	}
+
+	AtlasClientConfig: {
+		DisplayName: Atlas Table (client)
+
+		LogChanges: {
+			Label: Log map changes
+			Tooltip: For testing. Writes every map change the atlas notices around you to the client log.
+		}
+	}
+}

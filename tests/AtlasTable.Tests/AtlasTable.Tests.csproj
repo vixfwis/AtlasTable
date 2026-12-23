@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <!-- The default Steam install; override with -p:TmlDir=... or a TmlDir environment variable. -->
+    <TmlDir Condition="'$(TmlDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\tModLoader</TmlDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AtlasTable">
+      <HintPath>..\..\bin\$(Configuration)\net8.0\AtlasTable.dll</HintPath>
+    </Reference>
+    <Reference Include="tModLoader">
+      <HintPath>$(TmlDir)\tModLoader.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net">
+      <HintPath>$(TmlDir)\Libraries\log4net\2.0.8.0\log4net.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
